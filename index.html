@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#0F172A" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230F172A'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' font-weight='600' fill='%232DD4BF' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+<title>Sylvain Sax — Week-end de mariage · Cocktail de bienvenue et retour de mariage</title>
+<meta name="description" content="Saxophone live pour votre week-end de mariage : cocktail de bienvenue du vendredi et brunch du retour de mariage le dimanche. Formule unique : environ 2 h de prestation live, 840 € TTC, sonorisation incluse." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:title" content="Sylvain Sax — Week-end de mariage" />
+<meta property="og:description" content="Saxophone live pour votre week-end de mariage : cocktail de bienvenue du vendredi et brunch du retour de mariage le dimanche. Formule unique : environ 2 h de prestation live, 840 € TTC, sonorisation incluse." />
+<link rel="preload" as="image" href="images/photo-01.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0F172A; --surface:#1E293B; --surface-2:#182338;
+    --text:#E2E8F0; --soft:#CBD5E1; --muted:#94A3B8; --faint:#7C8DA6;
+    --accent:#14B8A6; --accent-light:#2DD4BF;
+    --hairline:rgba(255,255,255,.08); --hairline-strong:rgba(255,255,255,.14);
+    --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+    --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+    --radius:4px;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:clip}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:var(--sans); font-weight:300; line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+    text-size-adjust:100%; -webkit-text-size-adjust:100%;
+  }
+  img{max-width:100%; height:auto; display:block}
+  a{color:inherit}
+  .wrap{
+    max-width:70rem; margin:0 auto;
+    padding-left:max(clamp(1.1rem,4vw,2.5rem),env(safe-area-inset-left,0px));
+    padding-right:max(clamp(1.1rem,4vw,2.5rem),env(safe-area-inset-right,0px));
+  }
+  section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+  .eyebrow{
+    font-size:.6875rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--accent-light); margin:0 0 1rem;
+  }
+  h1,h2,h3{font-family:var(--serif); font-weight:600; line-height:1.15; margin:0; color:#fff; text-wrap:balance}
+  h2{font-size:clamp(1.9rem,4.5vw,2.9rem); text-align:center}
+  .rule{width:44px; height:1px; background:var(--accent); margin:1.4rem auto}
+  .lede{text-align:center; color:var(--muted); max-width:38.75rem; margin:0 auto; font-size:1.05rem}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; min-height:48px;
+    padding:.8rem 1.9rem; border:1px solid var(--hairline-strong); border-radius:var(--radius);
+    font-size:.78rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+    text-decoration:none; color:#fff; background:rgba(15,23,42,.35);
+    text-align:center; overflow-wrap:anywhere;
+    transition:border-color .3s var(--ease), background .3s var(--ease), color .3s var(--ease);
+  }
+  .btn:hover,.btn:focus-visible{border-color:var(--accent); background:rgba(20,184,166,.14)}
+  .btn-solid{background:var(--accent); border-color:var(--accent); color:#06231F}
+  .btn-solid:hover,.btn-solid:focus-visible{background:var(--accent-light); color:#06231F}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:clamp(1rem,3vw,2.5rem) 0 0}
+  .hero-frame{
+    position:relative; border:1px solid var(--hairline-strong); border-radius:var(--radius);
+    overflow:hidden; min-height:min(88svh,860px);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding:clamp(3rem,8vw,5.5rem) clamp(1.2rem,5vw,4rem) 0;
+  }
+  .hero-frame::before{
+    content:""; position:absolute; inset:0;
+    background:url("images/photo-02.jpg") center 38%/cover no-repeat;
+  }
+  .hero-frame::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(180deg,rgba(15,23,42,.62) 0%,rgba(15,23,42,.45) 42%,rgba(15,23,42,.88) 100%);
+  }
+  .hero-inner{position:relative; z-index:1; max-width:47.5rem}
+  .hero h1{font-size:clamp(2.4rem,6.5vw,4.3rem); font-weight:600}
+  .hero .sub{color:#E7EEF7; font-size:clamp(1.02rem,2.4vw,1.22rem); max-width:35rem; margin:1.5rem auto 2.2rem}
+  .hero-stats{
+    position:relative; z-index:1; width:100%; max-width:51.25rem;
+    margin-top:clamp(3rem,7vw,5rem); padding:1.8rem 0 2.2rem;
+    border-top:1px solid rgba(255,255,255,.22);
+    display:grid; grid-template-columns:repeat(3,1fr);
+  }
+  .hero-stats div+div{border-left:1px solid rgba(255,255,255,.18)}
+  .hero-stats strong{display:block; font-family:var(--serif); font-size:clamp(1.6rem,4vw,2.2rem); font-weight:600; color:#fff; line-height:1.1}
+  .hero-stats span{font-size:.66rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--soft)}
+
+  /* ---------- Deux occasions ---------- */
+  .occasions{display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.2rem,3vw,2.25rem); margin-top:clamp(2.5rem,5vw,4rem)}
+  .occasion{background:var(--surface-2); border:1px solid var(--hairline); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column}
+  .occasion figure{margin:0; aspect-ratio:16/10; overflow:hidden}
+  .occasion figure img{width:100%; height:100%; object-fit:cover}
+  .occasion .body{padding:clamp(1.6rem,3.5vw,2.6rem); display:flex; flex-direction:column; gap:1rem; flex:1}
+  .occasion h3{font-size:clamp(1.5rem,3vw,1.9rem)}
+  .occasion p{margin:0; color:var(--soft)}
+  .occasion .note{
+    margin-top:auto; padding-top:1rem; border-top:1px solid var(--hairline);
+    color:var(--muted); font-size:.95rem;
+  }
+  .occasion .note strong{color:var(--accent-light); font-weight:600}
+
+  /* ---------- Styles musicaux ---------- */
+  .styles{
+    margin-top:clamp(2.5rem,5vw,4rem); padding:2.6rem 0;
+    border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);
+    display:grid; grid-template-columns:repeat(4,1fr); gap:2rem clamp(1.2rem,3vw,2.5rem);
+  }
+  .styles h3{font-family:var(--sans); font-size:.72rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-light); margin-bottom:.7rem}
+  .styles p{margin:0; color:var(--muted)}
+
+  /* ---------- Bandeau photo ---------- */
+  .banner{position:relative; border-radius:var(--radius); overflow:hidden; border:1px solid var(--hairline)}
+  .banner img{width:100%; height:clamp(300px,52vw,520px); object-fit:cover; object-position:center 42%}
+  .banner figcaption{
+    position:absolute; inset:auto 0 0 0; padding:3.5rem clamp(1.4rem,4vw,2.6rem) 1.6rem;
+    background:linear-gradient(180deg,transparent,rgba(15,23,42,.92));
+  }
+  .banner figcaption strong{display:block; font-family:var(--serif); font-size:clamp(1.3rem,3vw,1.7rem); font-weight:600; color:#fff}
+  .banner figcaption span{color:var(--soft)}
+
+  /* ---------- Formules ---------- */
+  .formules{max-width:46rem; margin:clamp(2.5rem,5vw,4rem) auto 0}
+  .formule{
+    position:relative; background:var(--surface-2); border:1px solid var(--hairline);
+    border-radius:var(--radius); padding:clamp(1.8rem,4vw,3rem);
+    display:flex; flex-direction:column;
+  }
+  .formule.featured{border-color:var(--accent); background:linear-gradient(180deg,rgba(20,184,166,.10),var(--surface-2) 55%)}
+  .badge{
+    position:absolute; top:0; left:50%; transform:translate(-50%,-50%);
+    background:var(--accent); color:#06231F; text-align:center;
+    width:max-content; max-width:calc(100% - 2rem);
+    font-size:.66rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+    padding:.45rem 1rem; border-radius:2px;
+  }
+  .formule h3{font-size:clamp(1.6rem,3.4vw,2.1rem)}
+  .formule .for{color:var(--muted); margin:.5rem 0 0}
+  .price{margin:1.8rem 0 .2rem; display:flex; align-items:baseline; flex-wrap:wrap; gap:.4rem .8rem}
+  .price strong{font-family:var(--serif); font-size:clamp(2.6rem,6vw,3.6rem); font-weight:600; color:#fff; line-height:1}
+  .price span{color:var(--muted); font-size:.95rem}
+  .travel{color:var(--faint); font-size:.92rem; margin:0 0 1.6rem}
+  .formule ul{list-style:none; margin:0 0 2rem; padding:1.6rem 0 0; border-top:1px solid var(--hairline); display:grid; gap:.85rem}
+  .formule li{position:relative; padding-left:1.6rem; color:var(--soft)}
+  .formule li::before{content:"—"; position:absolute; left:0; color:var(--accent)}
+  .formule li strong{color:#fff; font-weight:600}
+  .formule .btn{margin-top:auto; width:100%}
+
+  /* ---------- Fêtes de famille ---------- */
+  .occasions-extra{display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.2rem,3vw,2.25rem); margin-top:clamp(1.2rem,3vw,2.25rem)}
+  .occasion-text{background:var(--surface-2); border:1px solid var(--hairline); border-radius:var(--radius); padding:clamp(1.6rem,3vw,2.2rem)}
+  .occasion-text h3{font-size:1.55rem; margin-bottom:.8rem}
+  .occasion-text p:last-child{margin:0; color:var(--soft)}
+  .formules-extra{display:grid; gap:clamp(1.2rem,3vw,2.25rem); margin-top:clamp(1.2rem,3vw,2.25rem)}
+  .formule-row{
+    background:var(--surface-2); border:1px solid var(--hairline); border-radius:var(--radius);
+    padding:clamp(1.6rem,3.5vw,2.4rem);
+    display:grid; grid-template-columns:1.1fr 1.5fr .95fr; gap:clamp(1.4rem,3.5vw,2.8rem); align-items:center;
+  }
+  .formule-row h3{font-size:clamp(1.45rem,2.6vw,1.8rem)}
+  .formule-row .for{color:var(--muted); margin:.5rem 0 0}
+  .formule-row ul{list-style:none; margin:0; padding:0; display:grid; gap:.65rem}
+  .formule-row li{position:relative; padding-left:1.6rem; color:var(--soft)}
+  .formule-row li::before{content:"—"; position:absolute; left:0; color:var(--accent)}
+  .formule-row .price{margin:0 0 .2rem}
+  .formule-row .price strong{font-size:clamp(2.2rem,4vw,2.8rem)}
+  .formule-row .travel{margin:0 0 1.2rem}
+  .formule-row .btn{width:100%}
+
+  /* ---------- Réassurance ---------- */
+  .assurances{
+    padding:2.6rem 0; border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);
+    display:grid; grid-template-columns:repeat(4,1fr); gap:2rem clamp(1.2rem,3vw,2.5rem);
+  }
+  .assurances h3{font-family:var(--sans); font-size:.72rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-light); margin-bottom:.7rem}
+  .assurances p{margin:0; color:var(--muted)}
+
+  /* ---------- Témoignages ---------- */
+  .avis{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(1.2rem,3vw,2.25rem); margin-top:1.6rem}
+  .avis.two{grid-template-columns:1fr 1fr}
+  .avis-group{margin-top:clamp(2.5rem,5vw,3.5rem)}
+  .avis-group .eyebrow{text-align:center; margin:0}
+  .avis blockquote{
+    margin:0; background:var(--surface-2); border:1px solid var(--hairline); border-radius:var(--radius);
+    padding:clamp(1.6rem,3.5vw,2.4rem); display:flex; flex-direction:column;
+  }
+  .stars{color:var(--accent-light); letter-spacing:.35em; font-size:.8rem; margin-bottom:1.2rem}
+  .avis p{margin:0; font-family:var(--serif); font-style:italic; font-size:1.06rem; color:var(--soft)}
+  .avis footer{
+    margin-top:auto; padding-top:1.4rem; display:flex; justify-content:space-between; align-items:baseline; gap:1rem;
+  }
+  .avis .who{font-weight:600; color:#fff; border-top:1px solid var(--hairline); padding-top:1.2rem; flex:1}
+  .avis .what{font-size:.66rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--accent-light); border-top:1px solid var(--hairline); padding-top:1.2rem}
+
+  /* ---------- Réservation ---------- */
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:2rem clamp(1.2rem,3vw,2.5rem); margin-top:clamp(2.5rem,5vw,4rem)}
+  .step{border-top:1px solid var(--accent); padding-top:1.4rem}
+  .step .num{font-size:.7rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--accent-light)}
+  .step h3{font-size:1.45rem; margin:.7rem 0 .6rem}
+  .step p{margin:0; color:var(--muted)}
+
+  /* ---------- Pied de page ---------- */
+  .contact{border-top:1px solid var(--hairline); text-align:center; padding:clamp(3.5rem,7vw,5.5rem) 0 3rem}
+  .contact .name{font-family:var(--serif); font-size:clamp(2rem,5vw,2.8rem); font-weight:600; color:#fff}
+  .contact .role{font-size:.7rem; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); margin:.7rem 0 2.4rem}
+  .contact .actions{display:flex; flex-wrap:wrap; gap:1rem; justify-content:center}
+  .contact .meta{color:var(--muted); margin:2.2rem 0 0}
+  .contact .meta strong{color:var(--soft); font-weight:600}
+
+  .to-top{
+    position:fixed; right:1rem; z-index:5;
+    bottom:calc(1rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    width:48px; height:48px; display:grid; place-items:center;
+    background:var(--surface); border:1px solid var(--hairline-strong); border-radius:var(--radius);
+    color:var(--soft); text-decoration:none; font-size:1.05rem;
+    opacity:.92;
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+  }
+
+  /* Grands écrans et TV : tout grandit proportionnellement (lecture à distance) */
+  @media (min-width:1600px){
+    html{font-size:18px}
+    .hero-frame{min-height:min(88svh,54rem)}
+  }
+  @media (min-width:2200px){
+    html{font-size:21px}
+  }
+  @media (min-width:3000px){
+    html{font-size:26px}
+  }
+
+  /* Tablette paysage et petit portable */
+  @media (max-width:1024px){
+    .avis{grid-template-columns:1fr 1fr}
+    .avis:not(.two) blockquote:last-child{grid-column:1/-1}
+  }
+  /* Tablette portrait */
+  @media (max-width:900px){
+    .styles,.assurances,.steps{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:860px){
+    .formule-row{grid-template-columns:1fr}
+  }
+  /* Téléphone */
+  @media (max-width:680px){
+    .occasions,.formules,.occasions-extra,.avis,.avis.two{grid-template-columns:1fr}
+    .avis:not(.two) blockquote:last-child{grid-column:auto}
+    .formule.featured{margin-top:1rem}
+    .hero-frame{min-height:82svh}
+    .hero-stats span{font-size:.58rem; letter-spacing:.12em}
+    .contact .actions .btn{flex:1 1 100%}
+    .avis footer{flex-wrap:wrap}
+  }
+  @media (max-width:460px){
+    .styles,.assurances,.steps{grid-template-columns:1fr}
+    .btn{padding:.8rem 1.1rem; letter-spacing:.12em}
+    .hero-stats strong{font-size:1.35rem}
+  }
+  /* Téléphone en paysage : hero compact, pas d'écran bloqué sur le titre */
+  @media (max-height:500px) and (orientation:landscape){
+    .hero-frame{min-height:0; padding-top:2.2rem}
+    .hero-stats{margin-top:2rem; padding:1.2rem 0 1.4rem}
+    section{padding:2.8rem 0}
+  }
+
+  /* Impression / PDF */
+  @media print{
+    body{background:#fff; color:#1B2A3A; padding-bottom:0}
+    .to-top{display:none}
+    .hero-frame{min-height:0; border-color:#CBD5E1}
+    .hero-frame::before,.hero-frame::after{display:none}
+    .hero h1,.contact .name{color:#1B2A3A}
+    .hero .sub{color:#334155}
+    .hero-stats{border-top-color:#CBD5E1}
+    .hero-stats strong{color:#1B2A3A}
+    .hero-stats span{color:#475569}
+    h2,h3{color:#1B2A3A}
+    .occasion,.occasion-text,.formule,.formule-row,.avis blockquote{
+      background:#fff; border-color:#CBD5E1; break-inside:avoid;
+    }
+    .occasion p,.occasion-text p:last-child,.formule li,.formule-row li,.avis p{color:#334155}
+    .price strong,.avis .who{color:#1B2A3A}
+    section{padding:2rem 0}
+    a{text-decoration:none}
+  }
+
+  /* ---------- Responsive renforcé : smartphone, tablette, ordinateur, TV ---------- */
+  .occasion-text{display:flex;flex-direction:column;gap:1rem}
+  .occasion-text .note{margin-top:auto;padding-top:1rem;border-top:1px solid var(--hairline);color:var(--muted);font-size:.95rem}
+  .occasion-text .note strong{color:var(--accent-light);font-weight:600}
+  .occasion-text p{margin:0;color:var(--soft)}
+  @media (min-width:1600px){.wrap{max-width:82rem}}
+  @media (min-width:2200px){.wrap{max-width:96rem} body{padding-left:2vw;padding-right:2vw}}
+  @media (max-width:680px){.hero h1{font-size:clamp(2rem,10vw,2.8rem)} .btn{width:100%} .hero .btn{width:auto;max-width:100%}}
+  @media (max-width:360px){.hero-stats{grid-template-columns:1fr;gap:1rem}.hero-stats div+div{border-left:0;border-top:1px solid rgba(255,255,255,.18);padding-top:1rem}}
+</style>
+</head>
+<body id="top">
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-frame">
+      <div class="hero-inner">
+        <p class="eyebrow">Week-end de mariage · Vendredi &amp; dimanche</p>
+        <h1>L'élégance du saxophone live, du vendredi au dimanche</h1>
+        <p class="sub">Du cocktail de bienvenue du vendredi au brunch du retour de mariage le dimanche, je prolonge la fête en musique, en douceur et en proximité avec vos invités.</p>
+        <a class="btn" href="#formules">Voir la formule unique</a>
+      </div>
+      <div class="hero-stats" aria-label="En quelques chiffres">
+        <div><strong>80+</strong><span>Événements célébrés</span></div>
+        <div><strong>20 ans</strong><span>De pratique</span></div>
+        <div><strong>5,0/5</strong><span>Note Google</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="occasions-title">
+    <div class="wrap">
+      <h2 id="occasions-title">Le week-end, la fête se prolonge</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Cocktail de bienvenue le vendredi, retour de mariage le dimanche : une même envie, retrouver vos proches autour d'une musique live qui s'adapte à l'ambiance, du premier verre au dernier morceau.</p>
+
+      <div class="occasions">
+<article class="occasion">
+<figure><img src="images/photo-03.jpg" alt="Sylvain Sax au saxophone au milieu des invités pendant un cocktail" loading="lazy" decoding="async" /></figure>
+<div class="body">
+<p class="eyebrow">Vendredi · Cocktail de bienvenue</p>
+<h3>Accueillir vos invités en musique</h3>
+<p>La veille du mariage, vos proches arrivent de partout. Je crée une ambiance élégante et chaleureuse pendant le cocktail de bienvenue, pour que tout le monde fasse connaissance en musique avant le grand jour.</p>
+<p>Un premier moment live, doux et festif, qui donne le ton de tout le week-end.</p>
+<p class="note"><strong>En pratique :</strong> environ 2 h de saxophone live, sonorisation incluse, programmation sur mesure et jusqu'à 5 titres « coup de cœur ».</p>
+</div>
+</article>
+<article class="occasion">
+          <figure><img src="images/photo-04.jpg" width="1600" height="1067" alt="Sylvain Sax joue du saxophone devant un château, le jour d'un mariage" loading="lazy" decoding="async" /></figure>
+          <div class="body">
+            <p class="eyebrow">Retour de mariage</p>
+            <h3>Le brunch du lendemain, en musique</h3>
+            <p>Le lendemain du mariage, vos invités se retrouvent pour un brunch ou un déjeuner détendu. Je joue au milieu d'eux, dans une ambiance chic et conviviale, avec un répertoire multigénérationnel qui monte en énergie si l'envie de danser repart.</p>
+            <p>C'est aussi une belle façon de vivre le saxophone live si le samedi était déjà réservé : le dimanche, vos proches sont encore là, et la fête peut continuer.</p>
+            <p class="note"><strong>En pratique :</strong> saxophone live pendant votre brunch, programmation sur mesure et jusqu'à 5 titres « coup de cœur ».</p>
+          </div>
+        </article>
+</div>
+</div>
+</section>
+
+  <section aria-labelledby="styles-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="styles-title">Univers et styles musicaux</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Un répertoire moderne pensé pour toutes les générations, ajusté en temps réel à l'ambiance de votre week-end.</p>
+      <div class="styles">
+        <div>
+          <h3>Chill &amp; lounge</h3>
+          <p>Klingande, Kungs, Bakermat, Robin Schulz, Kygo, Dua Lipa…</p>
+        </div>
+        <div>
+          <h3>Pop &amp; grands succès</h3>
+          <p>Coldplay, Ed Sheeran, Sabrina Carpenter, Elton John, Daft Punk…</p>
+        </div>
+        <div>
+          <h3>Funk, disco &amp; soul</h3>
+          <p>Earth, Wind &amp; Fire, ABBA, Bruno Mars, Stevie Wonder, Michael Jackson…</p>
+        </div>
+        <div>
+          <h3>Romantique &amp; acoustique</h3>
+          <p>John Legend, Yiruma, reprises acoustiques et versions instrumentales épurées…</p>
+        </div>
+      </div>
+
+      <figure class="banner" style="margin:clamp(2.5rem,5vw,4rem) 0 0">
+        <img src="images/photo-05.jpg" width="2240" height="1493" alt="Sylvain Sax joue du saxophone face à un invité qui danse pendant un cocktail sous une grange en bois, tonneaux et mange-debout autour d'eux" loading="lazy" decoding="async" />
+        <figcaption>
+          <strong>Au cœur de vos invités</strong>
+          <span>L'ambiance, l'élégance et la complicité des prestations live.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="formules" aria-labelledby="formules-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="formules-title">La formule unique</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Une seule formule, un seul tarif : cocktail de bienvenue du vendredi ou retour de mariage du dimanche.</p>
+
+      <div class="formules">
+        <article class="formule featured">
+          <span class="badge">Formule unique</span>
+          <h3>Week-end de mariage</h3>
+          <p class="for">Vendredi ou dimanche</p>
+          <p class="price"><strong>840&nbsp;€</strong><span>TTC · 700&nbsp;€ HT</span></p>
+          <p class="travel">Frais de déplacement en sus, selon le lieu de réception.</p>
+          <ul>
+            <li><strong>Environ 2&nbsp;h de prestation live</strong> au saxophone, au cœur de vos invités</li>
+            <li>Ambiance adaptée à votre week-end, de la douceur du cocktail de bienvenue ou du brunch aux moments plus festifs</li>
+            <li>Programmation musicale sur mesure, pour toutes les générations</li>
+            <li>Jusqu'à 5 demandes spécifiques incluses</li>
+            <li>Accompagnement de vos moments forts : discours et annonces</li>
+            <li>Sonorisation incluse</li>
+            <li>Micro à disposition pour les discours et annonces</li>
+          </ul>
+          </article>
+      </div>
+
+      <div class="assurances" style="margin-top:clamp(3rem,6vw,4.5rem)">
+        <div>
+          <h3>Sonorisation adaptée</h3>
+          <p>Un matériel dimensionné pour votre brunch ou votre vin d'honneur, en intérieur comme en extérieur.</p>
+        </div>
+        <div>
+          <h3>Répertoire sur mesure</h3>
+          <p>La playlist et le rythme s'ajustent en temps réel, avec vos titres « coup de cœur ».</p>
+        </div>
+        <div>
+          <h3>Assurance RC Pro</h3>
+          <p>Protection du lieu et des invités. Attestation fournie sur demande.</p>
+        </div>
+        <div>
+          <h3>Expérience</h3>
+          <p>Plus de 80 mariages et 20 ans de pratique.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="avis-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="avis-title">Ils racontent leur week-end</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Retours de mariage : ce que les mariés et leurs invités retiennent de leur week-end.</p>
+
+      <div class="avis-group">
+        <p class="eyebrow">Lendemain &amp; retour de mariage</p>
+        <div class="avis two">
+          <blockquote>
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p>« Un grand merci à Sylvain qui a fait de notre retour de mariage un moment inoubliable ! Les invités ont adoré et nous aussi !! C'était parfait ! Merci encore »</p>
+            <footer><span class="who">Clémentine Fauchoux</span><span class="what">Retour de mariage</span></footer>
+          </blockquote>
+          <blockquote>
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <p>« Sylvain a animé notre rebond de mariage ce week-end, tout le monde a adoré sa prestation, il a mis une super ambiance ! Je recommande vivement ! À très vite, Marie »</p>
+            <footer><span class="who">Marie Herbette</span><span class="what">Rebond de mariage</span></footer>
+          </blockquote>
+        </div>
+      </div>
+
+      </div>
+  </section>
+
+  <section aria-labelledby="reserver-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="reserver-title">Comment réserver</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Un accompagnement simple, étape par étape.</p>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01 · Contact</span>
+          <h3>Premier échange</h3>
+          <p>Par téléphone, Instagram ou e-mail, pour vérifier la disponibilité de votre dimanche.</p>
+        </div>
+        <div class="step">
+          <span class="num">02 · Contrat</span>
+          <h3>Réservation</h3>
+          <p>Signature d'un contrat de réservation clair, qui protège chaque partie.</p>
+        </div>
+        <div class="step">
+          <span class="num">03 · Préparatifs</span>
+          <h3>Sur mesure</h3>
+          <p>Choix des morceaux clés et calage du déroulé. Le plus tôt sera le mieux.</p>
+        </div>
+        <div class="step">
+          <span class="num">04 · Le jour J</span>
+          <h3>Profitez</h3>
+          <p>Je m'occupe de toute la logistique musicale. Il ne vous reste qu'à vivre l'instant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="wrap">
+    <div class="name">Sylvain Sax</div>
+    <p class="role">Saxophoniste performeur</p>
+    <div class="actions">
+      <a class="btn" href="tel:+33628933995">06 28 93 39 95</a>
+      <a class="btn" href="mailto:sylvainchazalette@gmail.com">sylvainchazalette@gmail.com</a>
+    </div>
+    <p class="meta">Instagram · <strong>@sylvain_sax</strong> &nbsp;·&nbsp; Avis Google · <strong>5,0/5</strong></p>
+  </div>
+</footer>
+
+<a class="to-top" href="#top" aria-label="Retour en haut de la page">↑</a>
+</body>
+</html>
